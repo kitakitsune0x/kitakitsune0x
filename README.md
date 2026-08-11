@@ -10,6 +10,6 @@
 📖 Crypto • Startups • Internet rabbit holes
 🎮 Anime • Manga • Games • Music
 🖤 Chaos • Curiosity • Late-night ideas</pre>
-  <img src="https://kitakitsune.dev/api/vcounter" alt="kitakitsune Touhou visitor counter" />
+  <img src="https://kitakitsune.dev/api/vcounter?v=love-and-deepspace" alt="kitakitsune Love and Deepspace visitor counter" />
 </div>
 <br clear="both">
